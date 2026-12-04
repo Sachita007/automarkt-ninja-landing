@@ -454,6 +454,8 @@ html.booking-modal-open{overflow:hidden}
 header{padding:10px 16px}header img,.footer img{height:auto;aspect-ratio:876/471}header img{width:110px}
 .hero{padding-top:34px}.hero:before{inset:24px 6% 0}
 @media(max-width:560px){header{padding:8px}header img{width:96px}.hero{padding-top:24px}.hero .eyebrow{font-size:10.5px;letter-spacing:.07em;text-wrap:balance}}
+.video-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.video-grid h3{font-size:17px;line-height:1.3}
+@media(max-width:1000px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.video-grid{grid-template-columns:1fr}}
 /* ---------- Animations ---------- */
 @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @keyframes photo-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
@@ -517,14 +519,15 @@ details[open] p{animation:rise .35s ease both}
 <article class="card"><img class="media" loading="lazy" src="assets/client-results/jle-customs.webp" alt="JLE Customs shop"><div class="pad"><h3>$400K/Month Shop</h3><p>JLE Customs scaled three locations from $150K/month to $400K/month in 60 days.</p></div></article>
 </div></div></section>
 <section class="band tint" id="media"><div class="container"><p class="eyebrow">Featured on YouTube</p><h2>Watch the systems behind the growth.</h2><p>Practical conversations and shop breakdowns from operators doing the work.</p>
-<article class="youtube-featured" id="featured-video" data-video-id="zgtx4e15da8">
+<article class="youtube-featured" id="featured-video" data-video-id="Fe9Bp-y-IE0">
 <div class="youtube-featured-media"><div class="youtube-featured-frame">
-<button class="youtube-featured-poster" type="button" aria-label="Play video: We Built a $3.6M/Year PPF, Tint &amp; Ceramic Coating Shop"><img src="https://i.ytimg.com/vi/zgtx4e15da8/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"><span class="youtube-featured-play" aria-hidden="true"></span></button>
+<button class="youtube-featured-poster" type="button" aria-label="Play video: How We Scaled This PPF Shop From $100K/Month to $250K/Month in Just 4 Weeks"><img src="https://i.ytimg.com/vi/Fe9Bp-y-IE0/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy"><span class="youtube-featured-play" aria-hidden="true"></span></button>
 <button class="youtube-float-close" type="button" aria-label="Close mini player" hidden><span aria-hidden="true">×</span></button>
 </div></div>
-<div class="youtube-featured-copy"><p class="youtube-featured-badge"><span aria-hidden="true"></span>New episode · 49:06</p><h3>We Built a $3.6M/Year PPF, Tint &amp; Ceramic Coating Shop</h3><p>Solomon and Hadi talk hiring, offers, and the systems behind the numbers.</p><button class="btn youtube-featured-cta" type="button">Watch the episode <span aria-hidden="true">&nbsp;▶</span></button></div>
+<div class="youtube-featured-copy"><p class="youtube-featured-badge"><span aria-hidden="true"></span>New episode · 43:46</p><h3>How We Scaled This PPF Shop From $100K/Month to $250K/Month in Just 4 Weeks</h3><p>A full breakdown of how this PPF shop went from $100K a month to $250K a month in four weeks.</p><button class="btn youtube-featured-cta" type="button">Watch the episode <span aria-hidden="true">&nbsp;▶</span></button></div>
 </article>
-<div class="grid three video-grid">
+<div class="grid video-grid">
+<article class="card"><iframe class="media" loading="lazy" title="We Built a $3.6M per year PPF, Tint and Ceramic Coating Shop" src="https://www.youtube-nocookie.com/embed/zgtx4e15da8?rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="pad"><p class="eyebrow">49:06</p><h3>We Built a $3.6M/Year PPF, Tint &amp; Ceramic Coating Shop</h3></div></article>
 <article class="card"><iframe class="media" loading="lazy" title="How to build a $2.5M per year shop" src="https://www.youtube-nocookie.com/embed/cVM_SrRWAZ0?rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="pad"><p class="eyebrow">38:28</p><h3>How to Build a $2.5M/Year Tint, PPF &amp; Ceramic Coating Shop</h3></div></article>
 <article class="card"><iframe class="media" loading="lazy" title="Raw and Real with a $100K per month shop" src="https://www.youtube-nocookie.com/embed/BPdOzqfKy0g?rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="pad"><p class="eyebrow">33:41</p><h3>Raw &amp; Real with a $100K/Month Auto Detailing Shop</h3></div></article>
 <article class="card"><iframe class="media" loading="lazy" title="From $10K to $40K per month" src="https://www.youtube-nocookie.com/embed/YB3Ei_r9X9M?rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="pad"><p class="eyebrow">17:48</p><h3>This 17-Year-Old Scaled His Dad’s Shop From $10K to $40K/Month</h3></div></article></div>
@@ -552,7 +555,7 @@ details[open] p{animation:rise .35s ease both}
 </main>
 <footer class="footer"><div class="container"><img src="assets/automarkt-ninja-logo.png?v=2" alt="Automarkt Ninja"><p>Booked appointments and sales support for ambitious detailing shops.</p><nav aria-label="Footer"><a href="#results">Client Results</a><a href="#media">Videos</a><a href="#why-us">Why Us</a><a href="#faq">FAQ</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms</a></nav></div></footer>
 <aside class="video-teaser" aria-label="Featured video" hidden>
-<button class="video-teaser-open" type="button"><span class="video-teaser-thumb"><img src="https://i.ytimg.com/vi/zgtx4e15da8/mqdefault.jpg" width="320" height="180" alt="" loading="lazy"><span class="video-teaser-play" aria-hidden="true"></span></span><span class="video-teaser-copy"><small>New episode</small><strong>We Built a $3.6M/Year PPF, Tint &amp; Ceramic Shop</strong></span></button>
+<button class="video-teaser-open" type="button"><span class="video-teaser-thumb"><img src="https://i.ytimg.com/vi/Fe9Bp-y-IE0/mqdefault.jpg" width="320" height="180" alt="" loading="lazy"><span class="video-teaser-play" aria-hidden="true"></span></span><span class="video-teaser-copy"><small>New episode</small><strong>How We Scaled a PPF Shop From $100K to $250K/Month</strong></span></button>
 <button class="video-teaser-close" type="button" aria-label="Dismiss featured video"><span aria-hidden="true">×</span></button>
 </aside>
 <div class="mobile-sticky-cta"><a class="btn" href="booking.html">Let us help you as well <span aria-hidden="true">&nbsp;→</span></a></div>
